@@ -4,7 +4,7 @@
 
 [![Website](https://img.shields.io/badge/Website-biasengine.org-blue)](https://biasengine.org/)
 
-BiasEngine is an independent cloud-based torrent downloading and file access project.
+**BiasEngine** is an independent cloud-based torrent downloading and file access project.
 
 The idea is simple: add a torrent remotely, let the service handle the download, and access available files through direct HTTPS links or browser-based streaming.
 
